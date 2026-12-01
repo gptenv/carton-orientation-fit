@@ -1,0 +1,53 @@
+{
+  "request": {
+    "item_mm": [
+      9,
+      5,
+      3
+    ],
+    "padding_mm": 1,
+    "upright": true,
+    "cartons": [
+      {
+        "id": "large",
+        "inner_mm": [
+          12,
+          8,
+          5
+        ]
+      },
+      {
+        "id": "favored",
+        "inner_mm": [
+          7,
+          11,
+          5
+        ]
+      },
+      {
+        "id": "flat",
+        "inner_mm": [
+          12,
+          8,
+          4
+        ]
+      }
+    ]
+  },
+  "result": {
+    "selected": {
+      "id": "favored",
+      "oriented_item_mm": [
+        5,
+        9,
+        3
+      ],
+      "spare_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "fitting_cartons": 2
+  }
+}
